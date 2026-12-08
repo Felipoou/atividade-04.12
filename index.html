@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<style>
+    body{
+        background-color: rgb(240, 234, 234);
+        color: rgb(0, 0, 0);
+
+    }
+</style>
+<body>
+    <main>
+        <header>
+            <h1>Minha Lista de Tarefas</h1>
+                <form id="forma">
+                    <div id="container" class="jk">
+                        <input type="text" id="minha-tarefa" class="form" placeholder="Digite sua tarefa">
+                    </div>
+                    </br>
+                    <button type="submit" class="botao-add"
+                    >Adicionar</button>  
+                </form>
+        </header>
+        <header>
+            <section id="tarefas">
+            <button  type="button" id="todas" class="botao-task1">todas</button>
+            <button type="button" id="pendentes" class="botao-task2">pendentes</button>
+            <button type="button" id="concluidas" class="botao-task3">concluídas</button>
+            </section>
+            <section aria-label="Lista de tarefas">
+                <ul id="task-list" class="task-list"></ul>
+            </section>
+        </header>
+        <footer>
+            <span id="contador-pendentes">0 tarefas pendentes</span>
+            <button type="button" id="limpar-concluidas">Limpar concluídas</button>
+        </footer>
+            
+    </main>
+
+
+  
+    <script src="script.js"></script>
+</body>

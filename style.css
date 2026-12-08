@@ -1,0 +1,153 @@
+.form{
+    background-color :rgba(133, 195, 245, 0.548);
+    border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 12px;
+    margin : 10px;
+    width: 360px;
+}
+
+main header form {
+    margin-bottom: 30px;
+}
+.botao-add{
+    background-color :rgba(44, 219, 219, 0.863);
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 10px;
+   
+}
+.botao-add:hover{
+   background-color :#38c1dadc;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 10px;
+   
+}
+.botao-add:active{
+    background-color :#38c1dadc;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 10px;
+   
+}
+.botao-task1{
+    background-color :rgba(44, 219, 219, 0.863);
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task1:hover{
+    background-color :#1c8092dc;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task1:active{
+    background-color :#38c1dadc;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task2{
+    background-color :rgba(6, 124, 12, 0.863);
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task2:hover{
+    background-color :#027c2be5;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task2:active{
+    background-color :#0a9616dc;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task3{
+    background-color :rgba(50, 65, 197, 0.938);
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task3:hover{
+    background-color :#1831bddc;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.botao-task3:active{
+    background-color :#2522dadc;
+     border-radius : 10px;
+    border: 5px solid #000000;  
+    padding : 10px;
+    margin : 20px 5px;
+    width: 120px;
+    height: 48px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}

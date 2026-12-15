@@ -8,11 +8,29 @@ const listaTarefas = document.getElementById("task-list");
 const contadorPendentes = document.getElementById("contador-pendentes");
 const btnLimparConcluidas = document.getElementById("limpar-concluidas");
 
+const task_key="meus produtos";
 
-let tarefas = [];
+function salvarProdutos(){
+  localStorage.setItem(task_key, JSON.stringify(tarefas));
+}
+function carregarProdutos(){
+  const dadosSalvos= localStorage.getItem(task_key);
+  if (!dadosSalvos){
+    return[];
+  }
+  return JSON.parse(dadosSalvos);
+}
+
+
+let tarefas = carregarProdutos();
 let filtroAtual = "todas"; 
 let proximoId = 1;
 
+for (let i = 0; i < tarefas.length; i++) {
+  if (tarefas[i].id >= proximoId) {
+    proximoId = tarefas[i].id + 1;
+  }
+}
 
 function adicionarTarefa(textoDigitado) {
   const textoLimpo = textoDigitado.trim();
@@ -31,6 +49,7 @@ function adicionarTarefa(textoDigitado) {
   proximoId = proximoId + 1;
   tarefas.push(novaTarefa);
 
+  salvarProdutos()
   renderizar();
 }
 
@@ -42,7 +61,7 @@ function alternarConcluida(id) {
       break;
     }
   }
-
+  salvarProdutos()
   renderizar();
 }
 
@@ -55,6 +74,7 @@ function editarTarefa(id) {
       
       if (novoTexto !== null && novoTexto.trim() !== "") {
         tarefas[i].texto = novoTexto.trim();
+        salvarProdutos()
         renderizar();
       }
       break;
@@ -73,6 +93,7 @@ function excluirTarefa(id) {
   }
 
   tarefas = novaLista;
+  salvarProdutos()
   renderizar();
 }
 
@@ -87,6 +108,7 @@ function limparConcluidas() {
   }
 
   tarefas = tarefasRestantes;
+  salvarProdutos()
   renderizar();
 }
 
